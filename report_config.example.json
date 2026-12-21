@@ -1,0 +1,22 @@
+{
+  "organization_name": "",
+  "default_area": "Branch Offices",
+  "areas": [
+    {
+      "name": "Head Office",
+      "label": "Head Office",
+      "ips": [],
+      "ip_prefixes": ["10.10."],
+      "hostname_contains": ["HQ-"],
+      "hostnames": []
+    },
+    {
+      "name": "Data Center",
+      "label": "Data Center",
+      "ips": [],
+      "ip_prefixes": ["10.20."],
+      "hostname_contains": ["DC-"],
+      "hostnames": []
+    }
+  ]
+}

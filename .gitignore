@@ -1,0 +1,10 @@
+out/
+report/
+logs/
+cache/
+__pycache__/
+*.pyc
+.pydeps/
+*.csv
+!devices.example.csv
+report_config.json
